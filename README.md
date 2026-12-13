@@ -14,7 +14,7 @@ I like turning messy data into models and dashboards that people can actually ac
 | Project | What it does | Stack |
 |---|---|---|
 | [Credit Risk Modelling](https://github.com/narayan811/credit-risk-modelling) | Predicts term-loan approval risk bands (P1–P4) from bank + CIBIL data; tuned XGBoost reaches 78% accuracy | Python, scikit-learn, XGBoost |
-| Bank Customer Churn Analysis | WoE/IV churn scorecard plus a Power BI dashboard of high-risk segments | Python, Power BI |
+| [Bank Customer Churn Analysis](https://github.com/narayan811/bank-customer-churn) | Interpretable WoE/IV churn scorecard (ROC-AUC 0.86) with risk tiers and a Power BI-ready dashboard of high-risk segments | Python, scikit-learn, Power BI |
 | Anomaly Detection on Streaming Data | O(1) sliding-window percentiles, reservoir sampling and an autoencoder scorer | Python, DSA, ML |
 | Marketing Mix Modeling | Adstock + saturation model to estimate channel-level ROI | Python, statsmodels |
 | Quora Question Pair Detection | Duplicate-question classifier with BoW features, ~79% accuracy | Python, NLP, XGBoost |
