@@ -13,7 +13,7 @@ I like turning messy data into models and dashboards that people can actually ac
 ## 📌 Featured projects
 | Project | What it does | Stack |
 |---|---|---|
-| Credit Risk Modelling | Predicts term-loan approval classes; tuned XGBoost reaches 78% accuracy | Python, scikit-learn, XGBoost |
+| [Credit Risk Modelling](https://github.com/narayan811/credit-risk-modelling) | Predicts term-loan approval risk bands (P1–P4) from bank + CIBIL data; tuned XGBoost reaches 78% accuracy | Python, scikit-learn, XGBoost |
 | Bank Customer Churn Analysis | WoE/IV churn scorecard plus a Power BI dashboard of high-risk segments | Python, Power BI |
 | Anomaly Detection on Streaming Data | O(1) sliding-window percentiles, reservoir sampling and an autoencoder scorer | Python, DSA, ML |
 | Marketing Mix Modeling | Adstock + saturation model to estimate channel-level ROI | Python, statsmodels |
