@@ -18,5 +18,6 @@ I like turning messy data into models and dashboards that people can actually ac
 | [Anomaly Detection on Streaming Data](https://github.com/narayan811/streaming-anomaly-detection) | One-pass sensor anomaly detector: monotonic-deque window stats, min-heap reservoir sampling, NumPy autoencoder; catches 99% of simulated faults (F1 0.94) and 3/3 NAB machine failures | Python, NumPy, DSA, ML |
 | [Marketing Mix Modeling](https://github.com/narayan811/marketing-mix-modeling) | Adstock grid search + Hill saturation MMM on 2 years of weekly data (adj. R² 0.94 → 0.98), with diagnostics, channel ROI and budget re-split checked against ground truth | Python, statsmodels, SciPy |
 | [Quora Question Pair Detection](https://github.com/narayan811/quora-question-pairs) | Duplicate-question classifier on 404k Quora pairs: 22 fuzzy/token features + Bag-of-Words, t-SNE; XGBoost 81% accuracy (RF 79.5%) | Python, NLP, scikit-learn, XGBoost |
+| [E-Commerce Sales Dashboard](https://github.com/narayan811/ecommerce-sales-dashboard) | SQL KPIs (monthly revenue, top 10 products, country sales) and cohort retention on 1M UK online-retail sales, shown in an interactive dashboard with year/region filters | SQL, Python, Tableau-ready extracts |
 
 _Links will be added as each project is published._
