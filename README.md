@@ -15,8 +15,8 @@ I like turning messy data into models and dashboards that people can actually ac
 |---|---|---|
 | [Credit Risk Modelling](https://github.com/narayan811/credit-risk-modelling) | Predicts term-loan approval risk bands (P1–P4) from bank + CIBIL data; tuned XGBoost reaches 78% accuracy | Python, scikit-learn, XGBoost |
 | [Bank Customer Churn Analysis](https://github.com/narayan811/bank-customer-churn) | Interpretable WoE/IV churn scorecard (ROC-AUC 0.86) with risk tiers and a Power BI-ready dashboard of high-risk segments | Python, scikit-learn, Power BI |
-| Anomaly Detection on Streaming Data | O(1) sliding-window percentiles, reservoir sampling and an autoencoder scorer | Python, DSA, ML |
-| Marketing Mix Modeling | Adstock + saturation model to estimate channel-level ROI | Python, statsmodels |
+| [Anomaly Detection on Streaming Data](https://github.com/narayan811/streaming-anomaly-detection) | One-pass sensor anomaly detector: monotonic-deque window stats, min-heap reservoir sampling, NumPy autoencoder; catches 99% of simulated faults (F1 0.94) and 3/3 NAB machine failures | Python, NumPy, DSA, ML |
+| [Marketing Mix Modeling](https://github.com/narayan811/marketing-mix-modeling) | Adstock grid search + Hill saturation MMM on 2 years of weekly data (adj. R² 0.94 → 0.98), with diagnostics, channel ROI and budget re-split checked against ground truth | Python, statsmodels, SciPy |
 | [Quora Question Pair Detection](https://github.com/narayan811/quora-question-pairs) | Duplicate-question classifier on 404k Quora pairs: 22 fuzzy/token features + Bag-of-Words, t-SNE; XGBoost 81% accuracy (RF 79.5%) | Python, NLP, scikit-learn, XGBoost |
 
 _Links will be added as each project is published._
